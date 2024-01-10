@@ -15,3 +15,14 @@ Bij BNR werden we opgehaald door Menno. Toen zijn we naar een vrije ruimte gegaa
 Om een lang verhaal kort te maken is het de bedoeling om twee landingspagina's te maken. Op de een is het de bedoeling om een stream te kunnen starten, en op de ander geeft informatie over de BNR App. Dit is vooral bedoeld voor Android telefoons die gebruik maken van de playstore, aangezien dit nog niet zo goed werkt. Het is belangrijk te pushen over de BNR App aangezien uit de data blijkt dat de meeste luisteraars die luisteren naar de lineaire programmering van de BNR dit luisteren via de app.
 
 [Debriefing BNR.pdf](https://github.com/koeenm/the-startup-responsive-interactieve-website/files/13886266/Debriefing.BNR.pdf)
+
+Het doel is het ontwerpen en bouwen van een landingspagina, waar je terecht komt zodra je op een advertentie van het BNR
+hebt geklikt. Op deze pagina moet je verwezen worden naar de verschillende luistermogelijkheden
+van het BNR, en je moet in staat zijn om de app te kunnen downloaden op zowel IOS als Android. Dit
+alles met het doel om het aantal luisteracties van het BNR te vergroten.
+
+In de landingspagina is het van belang dat deze herkenning toont richting de advertenties en de
+primaire website van het BNR. Ruim 80% van alle gebruikers bezoeken de BNR-services op hun
+mobiel. Daarom is het belangrijk om mobile-first te ontwerpen, om zo het grootste gedeelte van de
+doelgroep aan te spreken. Houd rekening met de positie van de elementen op het scherm, zodat het
+ook een prettige interactie vormt voor de gebruikers.
