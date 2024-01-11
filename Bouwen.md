@@ -138,6 +138,6 @@ Hierna heb ik op de ul van de section podcasts en programma's de overflow-x op h
 
 Hier is het voor en na te zien:
 
-<img width="600" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/478dc64a-e277-45df-8072-9f9ab8e6a608">
-<img width="600" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/370dfbac-1d70-4599-9e59-23dd39d6e749">
+<img width="400" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/478dc64a-e277-45df-8072-9f9ab8e6a608">
+<img width="400" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/370dfbac-1d70-4599-9e59-23dd39d6e749">
 
