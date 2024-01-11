@@ -108,4 +108,36 @@ section.programs {
 }
 ```
 
+### Carrousel / swipe
+
+Ik mocht van Koop eerst geen swipe functie maken bij onder andere de programma's. Omdat dit te veel tijd in beslag zou nemen, en ik eerst moest focussen op de content. In eerst instantie heb ik daar naar geluisterd en had ik dit allemaal netjes onder elkaar gezet. Zo lijkt het ook alsof er meer content op de site staat. Maar ik heb er niet naar geluisterd omdat ik een soort carrousel veel leuker vond en ik had bedacht dat het niet zo heel veel tijd zou kosten. En het kostte ook niet zo lang.
+
+Ik bedacht eerst om de op de body de overflow-x op hidden te zetten. Dit zorgt er voor dat je niet horizontaal kan swipen: 
+
+``` CSS
+body {
+    background-color: var(--backgroundcolorlight);
+    overflow-x: hidden;
+}
+```
+
+Hierna heb ik op de ul van de section podcasts en programma's de overflow-x op hidden gezet en heb ik flex-wrap: wrap uitgezet. De flexwrap zorgde er eerst voor dat er 2 programma's naast elkaar richting beneden werden getoond.
+
+``` CSS
+    ul {
+        display: flex;
+        flex-direction: row;
+        overflow-x: auto;
+        list-style: none;
+        justify-content: start;
+        padding: 1.5em 0;
+        padding-left: 1em;
+        gap: 1em;
+    }
+```
+
+Hier is het voor en na te zien:
+
+<img width="600" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/478dc64a-e277-45df-8072-9f9ab8e6a608">
+<img width="600" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/370dfbac-1d70-4599-9e59-23dd39d6e749">
 
