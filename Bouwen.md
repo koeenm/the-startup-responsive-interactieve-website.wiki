@@ -141,3 +141,7 @@ Hier is het voor en na te zien:
 <img width="400" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/478dc64a-e277-45df-8072-9f9ab8e6a608">
 <img width="400" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/a8b59df1-96b0-41d5-9ca0-22fa8b380157">
 
+## Responsive design
+
+### Breakpoints
+
