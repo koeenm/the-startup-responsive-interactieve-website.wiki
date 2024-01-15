@@ -26,3 +26,5 @@ Ik ga een dropdown menu maken. BNR heeft een hamburger menu op de mobiele versie
 In mijn wireflow is te zien hoe mijn interactie eruit gaat zien. Door middel van margin wil ik het menu op het scherm laten komen, ik moet nog even tijdens het bouwen of het met margin-top, of margin-left of -right het mooiste gaat worden. Ook kan je het menu weer sluiten, door middel van het kruisje dat in plaats van het hamburger icoon in het scherm komt, wanneer het menu open geklapt is.
 
 Ik heb ook nog maar even het 3 stappenplan opgeschreven omdat ik het wel een beetje was vergeten hoe het ook al weer werkte, na er een lange tijd niet meer mee gewerkt te hebben.
+
+Het hamburger icoontje duidt een beetje feedforward aan, want wanneer je op dit icoontje klikt, dan gebeurt er iets, en dat is dat er een dropdown menu opent. In deze interactie is er niet echt feedback, deze interactie is alleen op de mobiele versie, en je kan niet bijvoorbeeld hoveren over het icoontje, omdat je op mobiel bent.
