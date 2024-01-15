@@ -21,7 +21,7 @@ Ik ga een dropdown menu maken. BNR heeft een hamburger menu op de mobiele versie
 
 ### Wireflow
 
-<img width="900" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/fffbd192-d11f-4a53-bc92-90f626072a6f">
+<img width="900" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/2eb20522-6cae-4618-ad6f-3908326254d4">
 
 In mijn wireflow is te zien hoe mijn interactie eruit gaat zien. Door middel van margin wil ik het menu op het scherm laten komen, ik moet nog even tijdens het bouwen of het met margin-top, of margin-left of -right het mooiste gaat worden. Ook kan je het menu weer sluiten, door middel van het kruisje dat in plaats van het hamburger icoon in het scherm komt, wanneer het menu open geklapt is.
 
