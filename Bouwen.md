@@ -143,5 +143,31 @@ Hier is het voor en na te zien:
 
 ## Responsive design
 
+Op telefoon is er een 1 koloms design. Alles is onder elkaar. Maar wanneer er de ruimte voor is, wil ik dit anders indelen. Mijn plan is om dan de uitgelichte programma's rechts verticaal te tonen en daarbij nog een extra promo voor de app. Door middel van bijvoorbeeld een QR code. Ik ben van plan dit te gaan doen met grid.
+
 ### Breakpoints
+
+## Interactie
+
+We moesten voor een opdracht ook een interactie toevoegen. Ik wil dat je op het hamburger icoontje kan klikken, waarna het menu zich opent. 
+
+<img width="900" src="https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/2eb20522-6cae-4618-ad6f-3908326254d4">
+
+Dit heb ik gemaakt door middel van het 3-stappenplan in javascript, en de margin-top van het menu veranderd. De 'Zero-state' is wanneer het menu niet in beeld is. Wanneer je op de hamburger icon klikt zal de margin van het menu veranderen met een transitie.
+
+Dit is de zero state
+``` CSS
+.burger-menu-dropdown {
+    margin-top: -15em;
+    transition: margin-top 0.3s;
+```
+
+En dit krijg je wanneer je op de hamburger hebt geklikt
+``` CSS
+.burger-menu-dropdown.active {
+    margin-top: 0;
+}
+```
+
+
 
