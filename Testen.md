@@ -12,9 +12,13 @@ Ik heb mijn site door de w3 validator heen gehaald. En het voornaamste probleem 
 
 1. Je bent beland op de luister pagina van de BNR website. Maar je wilt naar een ander deel van de website en wilt navigeren door middel van een menu.
 
-## Testen met klasgenoten 
+## User test door klasgenoten
 
-### Testen die op mijn site zijn gedaan
+Onder andere heeft Jesse mijn website getest. Het was voor hem duidelijk dat hij via het hamburger icoontje het menu kon openen om via hier door de website te kunnen navigeren. Als feedback heeft hij gezegd dat het misschien nog duidelijker aangegeven zou kunnen worden door een ::after achter de img te zetten en dan bijvoorbeeld 'menu' onder de img te zetten. Waardoor dit nog beter als menu is aangegeven, zeker voor mensen die niet zo veel verstand hebben van websites.
+
+[User test van Jesse](https://github.com/koeenm/the-startup-responsive-interactieve-website/issues/14)
+
+## Html test door klasgenoten
 
 [Issue 1](https://github.com/koeenm/the-startup-responsive-interactieve-website/issues/4)
 
@@ -32,7 +36,7 @@ Eva schreef dat ik nog wat duidelijkere class namen kan gebruiken. Hierbij linkt
 
 Jesse viel het op dat ik een < p > om mijn < img > heb staan. Wat natuurlijk overbodig is.
 
-### Testen die ik heb gedaan
+## Html testen die ik heb gedaan
 
 #### Sammy 
 
@@ -55,6 +59,16 @@ Html test:
 Html test:
 
 [Issue 1](https://github.com/lisagjh/the-startup/issues/25)
+
+## User tests die ik heb gedaan
+
+### User test Jesse 
+
+[Link naar user test issue](https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/22)
+
+### User test Sammy
+
+[Link naar user test issue](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/issues/21)
 
 
 
