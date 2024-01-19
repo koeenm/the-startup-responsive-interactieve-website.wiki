@@ -52,13 +52,19 @@ Html test:
 
 Html test:
 
-[Issue 1](https://github.com/itsValyria/the-startup-responsive-interactieve-website/issues/4)
+[Issue](https://github.com/itsValyria/the-startup-responsive-interactieve-website/issues/4)
 
 #### Lisa 
 
 Html test:
 
-[Issue 1](https://github.com/lisagjh/the-startup/issues/25)
+[Issue](https://github.com/lisagjh/the-startup/issues/25)
+
+#### Lesley
+
+Html test: 
+
+[Issue (eigenlijk geen eens een issue)](https://github.com/OniWithTheHoodie/the-startup-responsive-interactieve-website/issues/10)
 
 ## User tests die ik heb gedaan
 
