@@ -16,8 +16,6 @@ Ik heb mijn site door de w3 validator heen gehaald. En het voornaamste probleem 
 
 ### Testen die op mijn site zijn gedaan
 
-#### w3 validator
-
 [Issue 1](https://github.com/koeenm/the-startup-responsive-interactieve-website/issues/4)
 
 Deze issue beschrijft dat ik spaties gebruik in mijn src, wat ik nu vervang met '-' of '_'.
