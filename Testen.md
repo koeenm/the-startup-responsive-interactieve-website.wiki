@@ -11,3 +11,24 @@ Ik heb mijn site door de w3 validator heen gehaald. En het voornaamste probleem 
 #### Scenario's
 
 1. Je bent beland op de luister pagina van de BNR website. Maar je wilt naar een ander deel van de website en wilt navigeren door middel van een menu.
+
+## Testen met klasgenoten 
+
+### Testen die op mijn site zijn gedaan
+
+### Testen die ik heb gedaan
+
+#### Sammy 
+
+[Issue 1](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/issues/15)
+
+[Issue 2](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/issues/16)
+
+[Issue 3](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/issues/21)
+
+#### Eva
+
+[Issue 1](https://github.com/itsValyria/the-startup-responsive-interactieve-website/issues/4)
+
+
+
