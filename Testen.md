@@ -30,5 +30,9 @@ Ik heb mijn site door de w3 validator heen gehaald. En het voornaamste probleem 
 
 [Issue 1](https://github.com/itsValyria/the-startup-responsive-interactieve-website/issues/4)
 
+#### Lisa 
+
+[Issue 1](https://github.com/lisagjh/the-startup/issues/25)
+
 
 
