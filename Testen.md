@@ -30,7 +30,7 @@ Ik mis in een section een heading. Deze issue heb ik afgelopen week al ingeschot
 
 [Issue 3](https://github.com/koeenm/the-startup-responsive-interactieve-website/issues/7)
 
-Eva schreef dat ik nog wat duidelijkere class namen kan gebruiken. Hierbij linkte ze door naar https://getbem.com/naming/ het komt er op neer dat ik voor een class naam de 'plek' in de html schrijf. Bijvoorbeeld voor de class name schrijf je nog 'main__'.
+Eva schreef dat ik nog wat duidelijkere class namen kan gebruiken. Hierbij linkte ze door naar https://getbem.com/naming/ het komt er op neer dat ik voor een class naam de 'plek' in de html schrijf. Bijvoorbeeld voor de class name schrijf je nog 'main__', als deze class zich in de main bevind.
 
 [Issue 4](https://github.com/koeenm/the-startup-responsive-interactieve-website/issues/11)
 
