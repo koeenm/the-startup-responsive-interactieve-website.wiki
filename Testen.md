@@ -26,7 +26,7 @@ Deze issue beschrijft dat ik spaties gebruik in mijn src, wat ik nu vervang met 
 
 [Issue 2](https://github.com/koeenm/the-startup-responsive-interactieve-website/issues/5)
 
-Ik mis in een section een heading. Deze issue heb ik afgelopen week al ingeschoten gekregen door Tycho, alleen toen zocht ik nog even naar een oplossing. Nu weet ik een oplossing hiervoor, aangezien Sammy heeft geschreven dat ik ook een div kan gebruiken wanneer er geen header nodig is.
+Ik mis in een section een heading. Deze issue heb ik afgelopen week al ingeschoten gekregen door Tycho, alleen toen zocht ik nog even naar een oplossing. Nu weet ik een oplossing hiervoor, aangezien Sammy heeft geschreven dat ik ook een div kan gebruiken wanneer er geen header nodig is. (Krijn vertelde dit ook bij een presentatie)
 
 [Issue 3](https://github.com/koeenm/the-startup-responsive-interactieve-website/issues/7)
 
