@@ -38,7 +38,7 @@ Jesse viel het op dat ik een < p > om mijn < img > heb staan. Wat natuurlijk ove
 
 ## Html testen die ik heb gedaan
 
-#### Sammy 
+##### Sammy 
 
 Html test:
 
@@ -48,19 +48,19 @@ Html test:
 
 [Issue 3](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/issues/21)
 
-#### Eva
+##### Eva
 
 Html test:
 
 [Issue](https://github.com/itsValyria/the-startup-responsive-interactieve-website/issues/4)
 
-#### Lisa 
+##### Lisa 
 
 Html test:
 
 [Issue](https://github.com/lisagjh/the-startup/issues/25)
 
-#### Lesley
+##### Lesley
 
 Html test: 
 
@@ -68,15 +68,15 @@ Html test:
 
 ## User tests die ik heb gedaan
 
-### User test Jesse 
+##### User test Jesse 
 
 [Link naar user test issue](https://github.com/J3SS3HVA/the-startup-responsive-interactieve-website/issues/22)
 
-### User test Sammy
+##### User test Sammy
 
 [Link naar user test issue](https://github.com/SamaraFellaDina/the-startup-responsive-interactieve-website/issues/21)
 
-### User test Jasper 
+##### User test Jasper 
 
 [Link naar user test issue](https://github.com/Treppord/the-startup-responsive-interactieve-website/issues/1)
 
