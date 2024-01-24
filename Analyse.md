@@ -26,3 +26,5 @@ primaire website van het BNR. Ruim 80% van alle gebruikers bezoeken de BNR-servi
 mobiel. Daarom is het belangrijk om mobile-first te ontwerpen, om zo het grootste gedeelte van de
 doelgroep aan te spreken. Houd rekening met de positie van de elementen op het scherm, zodat het
 ook een prettige interactie vormt voor de gebruikers.
+
+![wiki](https://github.com/koeenm/the-startup-responsive-interactieve-website/assets/144009715/3c28f899-ecf7-4dff-87b4-6b4d64c6e3f1)
